@@ -110,9 +110,9 @@ ul.fb li small{display:block;color:var(--mut);margin-top:2px}
 </head>
 <body>
 <header>
-  <div class="hrow"><h1>🎬 Friends 英語トレーナー</h1><span class="sub" id="hdSub">275フレーズ・完璧 0</span></div>
+  <div class="hrow"><h1>🎬 Friends 英語トレーナー</h1><span class="sub" id="hdSub">355フレーズ・完璧 0</span></div>
   <label class="vh" for="epSel">エピソードを選択</label>
-  <select id="epSel" class="epsel"><option value="emxqzh6mzh1k7">S1E1 Friends（Scripts 101）</option><option value="emxr24wz2jle7">Scripts 102</option><option value="emxr257j20v8z">Scripts 103</option><option value="emxr25lp159h0">Scripts 104</option><option value="emxr25w0wetto">Scripts 105</option></select>
+  <select id="epSel" class="epsel"><option value="emxqzh6mzh1k7">Scripts 101</option><option value="emxr24wz2jle7">Scripts 102</option><option value="emxr257j20v8z">Scripts 103</option><option value="emxr25lp159h0">Scripts 104</option><option value="emxr25w0wetto">Scripts 105</option></select>
 </header>
 <main>
 <!-- ========== 1. リスニング ========== -->
@@ -124,12 +124,12 @@ ul.fb li small{display:block;color:var(--mut);margin-top:2px}
   </div>
   <div id="lMain">
   <div class="card">
-    <div class="meta"><span id="lPos">1 / 275</span><span id="lScene">Central Perk</span></div>
-    <div class="row" style="margin:8px 0 0"><span class="sp" id="lSp">Monica</span></div>
-    <div id="lEnWrap"><div class="en" id="lEn">Would you let it go? It's not that big a deal.</div></div>
+    <div class="meta"><span id="lPos">5 / 355</span><span id="lScene">Central Perk</span></div>
+    <div class="row" style="margin:8px 0 0"><span class="sp" id="lSp">Phoebe</span></div>
+    <div id="lEnWrap"><div class="en" id="lEn">Just, 'cause, I don't want her to go through what I went through with Carl- oh!</div></div>
     <button type="button" class="hiddenTxt hide" id="lEnHidden">英語字幕はOFFです（タップで一時表示）</button>
     <div class="note" id="lNote"></div>
-    <div id="lJpWrap" class="jp"><span id="lJp">もう放っておいてくれない?そんなに大したことじゃないよ。</span> <button type="button" class="btn sm" id="lJpEdit">✏ 訳</button></div>
+    <div id="lJpWrap" class="jp"><span id="lJp">ただ、カールのとき、私が経験したことを彼女に味わってほしくないから――ああ!</span> <button type="button" class="btn sm" id="lJpEdit">✏ 訳</button></div>
     <div id="lJpEditor" class="hide"><textarea id="lJpTa" style="min-height:70px" aria-label="日本語訳"></textarea><div class="row"><button type="button" class="btn pr" id="lJpSave">保存</button><button type="button" class="btn" id="lJpCancel">キャンセル</button></div></div>
   </div>
 
@@ -177,10 +177,10 @@ ul.fb li small{display:block;color:var(--mut);margin-top:2px}
   </div>
   <div id="sMain">
   <div class="card">
-    <div class="meta"><span id="sPos">1 / 275　Central Perk</span><span id="sBest">未挑戦</span></div>
-    <div class="row" style="justify-content:space-between;margin:8px 0 0"><span class="sp" id="sSp">Monica</span><button type="button" class="btn sm" id="sHideEn">英文を隠す</button></div>
-    <div class="en" id="sEn">Would you let it go? It's not that big a deal.</div>
-    <div class="jp" id="sJp">もう放っておいてくれない?そんなに大したことじゃないよ。</div>
+    <div class="meta"><span id="sPos">5 / 355　Central Perk</span><span id="sBest">未挑戦</span></div>
+    <div class="row" style="justify-content:space-between;margin:8px 0 0"><span class="sp" id="sSp">Phoebe</span><button type="button" class="btn sm" id="sHideEn">英文を隠す</button></div>
+    <div class="en" id="sEn">Just, 'cause, I don't want her to go through what I went through with Carl- oh!</div>
+    <div class="jp" id="sJp">ただ、カールのとき、私が経験したことを彼女に味わってほしくないから――ああ!</div>
   </div>
   <div class="row">
     <button type="button" class="btn" id="sPrev" aria-label="前のフレーズ">⏮</button>
@@ -199,7 +199,7 @@ ul.fb li small{display:block;color:var(--mut);margin-top:2px}
   <div id="result" aria-live="polite"></div>
   <details>
     <summary>💡 このフレーズの音のつながり</summary>
-    <ul class="fb" id="linkTips"><li class="w"><b>同化</b>　would you → 「ジュ」のように混ざる</li><li class="w"><b>フラップT</b>　let it → t が軽い「ラ行」に（例 get it → ゲリッ）</li><li class="w"><b>脱落</b>　it go → it の語尾はほとんど聞こえない</li><li class="w"><b>脱落</b>　not that → not の語尾はほとんど聞こえない</li><li class="w"><b>脱落</b>　that big → that の語尾はほとんど聞こえない</li></ul>
+    <ul class="fb" id="linkTips"><li class="w"><b>連結</b>　'cause i → 切らずに1語のようにつなげる</li><li class="w"><b>フラップT</b>　what i → t が軽い「ラ行」に（例 get it → ゲリッ）</li><li class="w"><b>脱落</b>　went through → went の語尾はほとんど聞こえない</li><li class="w"><b>連結</b>　carl oh → 切らずに1語のようにつなげる</li><li class="w"><b>弱形</b>　her / to は弱く短く（強く読む単語との強弱がポイント）</li></ul>
   </details>
   </div>
 </section>
@@ -237,7 +237,7 @@ ul.fb li small{display:block;color:var(--mut);margin-top:2px}
 <section id="v-data" aria-label="データと設定" class="">
   <details open="">
     <summary>📚 エピソード管理</summary>
-    <ul class="eplist" id="epList"><li class=""><b>S1E1 Friends（Scripts 101）</b><div class="mut">355フレーズ・訳 355・完璧 0</div><div class="row"><button type="button" class="btn sm" data-open="emxqzh6mzh1k7">開く</button><button type="button" class="btn sm" data-ren="emxqzh6mzh1k7">名前変更</button><button type="button" class="btn sm dg" data-del="emxqzh6mzh1k7">削除</button></div></li><li class=""><b>Scripts 102</b><div class="mut">276フレーズ・訳 276・完璧 0</div><div class="row"><button type="button" class="btn sm" data-open="emxr24wz2jle7">開く</button><button type="button" class="btn sm" data-ren="emxr24wz2jle7">名前変更</button><button type="button" class="btn sm dg" data-del="emxr24wz2jle7">削除</button></div></li><li class=""><b>Scripts 103</b><div class="mut">287フレーズ・訳 287・完璧 0</div><div class="row"><button type="button" class="btn sm" data-open="emxr257j20v8z">開く</button><button type="button" class="btn sm" data-ren="emxr257j20v8z">名前変更</button><button type="button" class="btn sm dg" data-del="emxr257j20v8z">削除</button></div></li><li class=""><b>Scripts 104</b><div class="mut">284フレーズ・訳 284・完璧 0</div><div class="row"><button type="button" class="btn sm" data-open="emxr25lp159h0">開く</button><button type="button" class="btn sm" data-ren="emxr25lp159h0">名前変更</button><button type="button" class="btn sm dg" data-del="emxr25lp159h0">削除</button></div></li><li class="cur"><b>Scripts 105</b>　<span class="tag">選択中</span><div class="mut">275フレーズ・訳 275・完璧 0</div><div class="row"><button type="button" class="btn sm" data-ren="emxr25w0wetto">名前変更</button><button type="button" class="btn sm dg" data-del="emxr25w0wetto">削除</button></div></li></ul>
+    <ul class="eplist" id="epList"><li class=""><b>Scripts 101</b><div class="mut">355フレーズ・訳 355・完璧 0</div><div class="row"><button type="button" class="btn sm" data-open="emxqzh6mzh1k7">開く</button><button type="button" class="btn sm" data-ren="emxqzh6mzh1k7">名前変更</button><button type="button" class="btn sm dg" data-del="emxqzh6mzh1k7">削除</button></div></li><li class=""><b>Scripts 102</b><div class="mut">276フレーズ・訳 276・完璧 0</div><div class="row"><button type="button" class="btn sm" data-open="emxr24wz2jle7">開く</button><button type="button" class="btn sm" data-ren="emxr24wz2jle7">名前変更</button><button type="button" class="btn sm dg" data-del="emxr24wz2jle7">削除</button></div></li><li class="cur"><b>Scripts 103</b>　<span class="tag">選択中</span><div class="mut">287フレーズ・訳 287・完璧 0</div><div class="row"><button type="button" class="btn sm" data-ren="emxr257j20v8z">名前変更</button><button type="button" class="btn sm dg" data-del="emxr257j20v8z">削除</button></div></li><li class=""><b>Scripts 104</b><div class="mut">284フレーズ・訳 284・完璧 0</div><div class="row"><button type="button" class="btn sm" data-open="emxr25lp159h0">開く</button><button type="button" class="btn sm" data-ren="emxr25lp159h0">名前変更</button><button type="button" class="btn sm dg" data-del="emxr25lp159h0">削除</button></div></li><li class=""><b>Scripts 105</b><div class="mut">275フレーズ・訳 275・完璧 0</div><div class="row"><button type="button" class="btn sm" data-open="emxr25w0wetto">開く</button><button type="button" class="btn sm" data-ren="emxr25w0wetto">名前変更</button><button type="button" class="btn sm dg" data-del="emxr25w0wetto">削除</button></div></li></ul>
     <button type="button" class="btn" id="sDemo">内蔵のS1E1（日本語訳付き）を追加／初期化</button>
   </details>
   <details open="" id="addBox">
@@ -259,7 +259,7 @@ Monica: There's nothing to tell! …" aria-label="英語Script"></textarea>
   </details>
   <details>
     <summary>🇯🇵 選択中のエピソードに日本語訳を取り込む</summary>
-    <p class="mut">対象：<b id="jCur">Scripts 105</b><br>「モニカ：〜」のような話者付きでも、1行＝1セリフでも読み込めます。英語Scriptのセリフと<b>上から順番に</b>対応させます。</p>
+    <p class="mut">対象：<b id="jCur">Scripts 103</b><br>「モニカ：〜」のような話者付きでも、1行＝1セリフでも読み込めます。英語Scriptのセリフと<b>上から順番に</b>対応させます。</p>
     <input type="file" id="jFile" accept=".docx,.txt,text/plain,application/vnd.openxmlformats-officedocument.wordprocessingml.document">
     <textarea id="jTa" placeholder="モニカ：…
 ジョーイ：…" aria-label="日本語訳Script"></textarea>
@@ -301,7 +301,7 @@ Monica: There's nothing to tell! …" aria-label="英語Script"></textarea>
   <button type="button" data-v="list"><span>📊</span>理解度</button>
   <button type="button" data-v="data"><span>⚙</span>データ</button>
 </nav>
-<div class="toast" id="toast" role="status" aria-live="polite">「Scripts 105」275フレーズを読み込みました／訳 238セリフ登録（件数一致 ✓）</div>
+<div class="toast" id="toast" role="status" aria-live="polite">Scripts 101 を開きました</div>
 <script>
 const Core=(()=>{
 'use strict';
