@@ -1,7 +1,7 @@
 <!DOCTYPE html>
-<html lang="ja">
-<head>
-<meta charset="utf-8">
+<!-- saved from url=(0043)file:///C:/Users/koolm/Downloads/index.html -->
+<html lang="ja"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#5B2A86">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -110,9 +110,9 @@ ul.fb li small{display:block;color:var(--mut);margin-top:2px}
 </head>
 <body>
 <header>
-  <div class="hrow"><h1>🎬 Friends 英語トレーナー</h1><span class="sub" id="hdSub"></span></div>
+  <div class="hrow"><h1>🎬 Friends 英語トレーナー</h1><span class="sub" id="hdSub">275フレーズ・完璧 0</span></div>
   <label class="vh" for="epSel">エピソードを選択</label>
-  <select id="epSel" class="epsel"></select>
+  <select id="epSel" class="epsel"><option value="emxqzh6mzh1k7">S1E1 Friends（Scripts 101）</option><option value="emxr24wz2jle7">Scripts 102</option><option value="emxr257j20v8z">Scripts 103</option><option value="emxr25lp159h0">Scripts 104</option><option value="emxr25w0wetto">Scripts 105</option></select>
 </header>
 <main>
 <!-- ========== 1. リスニング ========== -->
@@ -124,18 +124,18 @@ ul.fb li small{display:block;color:var(--mut);margin-top:2px}
   </div>
   <div id="lMain">
   <div class="card">
-    <div class="meta"><span id="lPos">-</span><span id="lScene"></span></div>
-    <div class="row" style="margin:8px 0 0"><span class="sp" id="lSp">-</span></div>
-    <div id="lEnWrap"><div class="en" id="lEn"></div></div>
+    <div class="meta"><span id="lPos">1 / 275</span><span id="lScene">Central Perk</span></div>
+    <div class="row" style="margin:8px 0 0"><span class="sp" id="lSp">Monica</span></div>
+    <div id="lEnWrap"><div class="en" id="lEn">Would you let it go? It's not that big a deal.</div></div>
     <button type="button" class="hiddenTxt hide" id="lEnHidden">英語字幕はOFFです（タップで一時表示）</button>
     <div class="note" id="lNote"></div>
-    <div id="lJpWrap" class="jp"><span id="lJp"></span> <button type="button" class="btn sm" id="lJpEdit">✏ 訳</button></div>
+    <div id="lJpWrap" class="jp"><span id="lJp">もう放っておいてくれない?そんなに大したことじゃないよ。</span> <button type="button" class="btn sm" id="lJpEdit">✏ 訳</button></div>
     <div id="lJpEditor" class="hide"><textarea id="lJpTa" style="min-height:70px" aria-label="日本語訳"></textarea><div class="row"><button type="button" class="btn pr" id="lJpSave">保存</button><button type="button" class="btn" id="lJpCancel">キャンセル</button></div></div>
   </div>
 
   <div class="row">
     <button type="button" class="btn" id="lPrev" aria-label="前のフレーズ">⏮</button>
-    <button type="button" class="btn pr big" id="lPlay">▶ 再生</button>
+    <button type="button" class="btn pr big" id="lPlay" aria-label="再生">▶ 再生</button>
     <button type="button" class="btn" id="lNext" aria-label="次のフレーズ">⏭</button>
   </div>
   <div class="row">
@@ -143,19 +143,19 @@ ul.fb li small{display:block;color:var(--mut);margin-top:2px}
     <button type="button" class="btn" id="lAuto">⏩ 連続再生：OFF</button>
   </div>
   <div class="lbl">再生スピード</div>
-  <div class="seg" data-rate-seg></div>
+  <div class="seg" data-rate-seg=""><button type="button" data-rate="0.5" class="" aria-pressed="false">0.5x</button><button type="button" data-rate="0.75" class="" aria-pressed="false">0.75x</button><button type="button" data-rate="0.9" class="" aria-pressed="false">0.9x</button><button type="button" data-rate="1" class="on" aria-pressed="true">1x</button><button type="button" data-rate="1.2" class="" aria-pressed="false">1.2x</button></div>
   <div class="lbl">字幕</div>
   <div class="row" style="margin-top:0">
-    <button type="button" class="btn" id="tEN" aria-pressed="true">EN 字幕</button>
-    <button type="button" class="btn" id="tJP" aria-pressed="true">日本語 字幕</button>
+    <button type="button" class="btn on" id="tEN" aria-pressed="true">EN 字幕</button>
+    <button type="button" class="btn on" id="tJP" aria-pressed="true">日本語 字幕</button>
   </div>
 
   <div class="lbl">このフレーズの理解度（自己評価）</div>
   <div class="rate" id="lRate">
-    <button type="button" data-r="1"><b>1</b>聞き取れない</button>
-    <button type="button" data-r="2"><b>2</b>一部わかる</button>
-    <button type="button" data-r="3"><b>3</b>ほぼわかる</button>
-    <button type="button" data-r="4"><b>4</b>完璧</button>
+    <button type="button" data-r="1" aria-pressed="false"><b>1</b>聞き取れない</button>
+    <button type="button" data-r="2" aria-pressed="false"><b>2</b>一部わかる</button>
+    <button type="button" data-r="3" aria-pressed="false"><b>3</b>ほぼわかる</button>
+    <button type="button" data-r="4" aria-pressed="false"><b>4</b>完璧</button>
   </div>
   <label class="row mut"><input type="checkbox" id="rateNext"> 評価したら次のフレーズへ進む</label>
   <div class="lbl">練習対象（⏮⏭で移動する範囲）</div>
@@ -177,36 +177,36 @@ ul.fb li small{display:block;color:var(--mut);margin-top:2px}
   </div>
   <div id="sMain">
   <div class="card">
-    <div class="meta"><span id="sPos">-</span><span id="sBest"></span></div>
-    <div class="row" style="justify-content:space-between;margin:8px 0 0"><span class="sp" id="sSp">-</span><button type="button" class="btn sm" id="sHideEn">英文を隠す</button></div>
-    <div class="en" id="sEn"></div>
-    <div class="jp" id="sJp"></div>
+    <div class="meta"><span id="sPos">1 / 275　Central Perk</span><span id="sBest">未挑戦</span></div>
+    <div class="row" style="justify-content:space-between;margin:8px 0 0"><span class="sp" id="sSp">Monica</span><button type="button" class="btn sm" id="sHideEn">英文を隠す</button></div>
+    <div class="en" id="sEn">Would you let it go? It's not that big a deal.</div>
+    <div class="jp" id="sJp">もう放っておいてくれない?そんなに大したことじゃないよ。</div>
   </div>
   <div class="row">
     <button type="button" class="btn" id="sPrev" aria-label="前のフレーズ">⏮</button>
     <button type="button" class="btn big" id="sModel">🔊 お手本（合成音声）</button>
     <button type="button" class="btn" id="sNext" aria-label="次のフレーズ">⏭</button>
   </div>
-  <div class="seg" data-rate-seg></div>
+  <div class="seg" data-rate-seg=""><button type="button" data-rate="0.5" class="" aria-pressed="false">0.5x</button><button type="button" data-rate="0.75" class="" aria-pressed="false">0.75x</button><button type="button" data-rate="0.9" class="" aria-pressed="false">0.9x</button><button type="button" data-rate="1" class="on" aria-pressed="true">1x</button><button type="button" data-rate="1.2" class="" aria-pressed="false">1.2x</button></div>
   <button type="button" class="rec" id="recBtn">🎙 録音して判定</button>
   <div class="live" id="live" aria-live="polite"></div>
   <label class="row mut"><input type="checkbox" id="shadow"> シャドーイング（お手本の再生後に自動で録音開始）</label>
   <div class="row">
-    <button type="button" class="btn" id="myPlay" disabled>🔈 自分の声</button>
-    <button type="button" class="btn" id="cmpPlay" disabled>🔁 合成音声 → 自分</button>
+    <button type="button" class="btn" id="myPlay" disabled="">🔈 自分の声</button>
+    <button type="button" class="btn" id="cmpPlay" disabled="">🔁 合成音声 → 自分</button>
   </div>
   <canvas id="wave" class="hide" aria-label="あなたの録音の波形"></canvas>
   <div id="result" aria-live="polite"></div>
   <details>
     <summary>💡 このフレーズの音のつながり</summary>
-    <ul class="fb" id="linkTips"></ul>
+    <ul class="fb" id="linkTips"><li class="w"><b>同化</b>　would you → 「ジュ」のように混ざる</li><li class="w"><b>フラップT</b>　let it → t が軽い「ラ行」に（例 get it → ゲリッ）</li><li class="w"><b>脱落</b>　it go → it の語尾はほとんど聞こえない</li><li class="w"><b>脱落</b>　not that → not の語尾はほとんど聞こえない</li><li class="w"><b>脱落</b>　that big → that の語尾はほとんど聞こえない</li></ul>
   </details>
   </div>
 </section>
 
 <!-- ========== 3. 進捗 ========== -->
 <section id="v-list" aria-label="理解度一覧">
-  <details open>
+  <details open="">
     <summary>📚 エピソード別の進捗</summary>
     <div class="epprog" id="epProg"></div>
   </details>
@@ -234,42 +234,44 @@ ul.fb li small{display:block;color:var(--mut);margin-top:2px}
 </section>
 
 <!-- ========== 4. データ・設定 ========== -->
-<section id="v-data" aria-label="データと設定">
-  <details open>
+<section id="v-data" aria-label="データと設定" class="">
+  <details open="">
     <summary>📚 エピソード管理</summary>
-    <ul class="eplist" id="epList"></ul>
+    <ul class="eplist" id="epList"><li class=""><b>S1E1 Friends（Scripts 101）</b><div class="mut">355フレーズ・訳 355・完璧 0</div><div class="row"><button type="button" class="btn sm" data-open="emxqzh6mzh1k7">開く</button><button type="button" class="btn sm" data-ren="emxqzh6mzh1k7">名前変更</button><button type="button" class="btn sm dg" data-del="emxqzh6mzh1k7">削除</button></div></li><li class=""><b>Scripts 102</b><div class="mut">276フレーズ・訳 276・完璧 0</div><div class="row"><button type="button" class="btn sm" data-open="emxr24wz2jle7">開く</button><button type="button" class="btn sm" data-ren="emxr24wz2jle7">名前変更</button><button type="button" class="btn sm dg" data-del="emxr24wz2jle7">削除</button></div></li><li class=""><b>Scripts 103</b><div class="mut">287フレーズ・訳 287・完璧 0</div><div class="row"><button type="button" class="btn sm" data-open="emxr257j20v8z">開く</button><button type="button" class="btn sm" data-ren="emxr257j20v8z">名前変更</button><button type="button" class="btn sm dg" data-del="emxr257j20v8z">削除</button></div></li><li class=""><b>Scripts 104</b><div class="mut">284フレーズ・訳 284・完璧 0</div><div class="row"><button type="button" class="btn sm" data-open="emxr25lp159h0">開く</button><button type="button" class="btn sm" data-ren="emxr25lp159h0">名前変更</button><button type="button" class="btn sm dg" data-del="emxr25lp159h0">削除</button></div></li><li class="cur"><b>Scripts 105</b>　<span class="tag">選択中</span><div class="mut">275フレーズ・訳 275・完璧 0</div><div class="row"><button type="button" class="btn sm" data-ren="emxr25w0wetto">名前変更</button><button type="button" class="btn sm dg" data-del="emxr25w0wetto">削除</button></div></li></ul>
     <button type="button" class="btn" id="sDemo">内蔵のS1E1（日本語訳付き）を追加／初期化</button>
   </details>
-  <details open id="addBox">
+  <details open="" id="addBox">
     <summary>➕ スクリプトを追加</summary>
     <p class="mut">エピソードごとに英語Scriptと日本語訳Scriptを読み込みます。理解度・スコア・訳はエピソードごとに別々に保存されます。</p>
     <div class="lbl">① 英語Script（.docx／.txt）※必須</div>
     <input type="file" id="sFile" accept=".docx,.txt,text/plain,application/vnd.openxmlformats-officedocument.wordprocessingml.document">
-    <textarea id="sTa" placeholder="ファイルを選ぶか、ここに貼り付け&#10;Monica: There's nothing to tell! …" aria-label="英語Script"></textarea>
+    <textarea id="sTa" placeholder="ファイルを選ぶか、ここに貼り付け
+Monica: There's nothing to tell! …" aria-label="英語Script"></textarea>
     <div class="lbl">② 日本語訳Script（.docx／.txt）※任意</div>
     <input type="file" id="sjFile" accept=".docx,.txt,text/plain,application/vnd.openxmlformats-officedocument.wordprocessingml.document">
     <textarea id="sjTa" style="min-height:70px" placeholder="モニカ：〜　または　1行＝1セリフ" aria-label="日本語訳Script"></textarea>
     <div class="lbl">③ エピソード名</div>
     <input type="text" id="sTitle" placeholder="例：S1E2" aria-label="エピソード名">
     <div class="lbl">追加方法</div>
-    <label class="row mut" style="margin:4px 0"><input type="radio" name="addMode" value="new" checked> 新しいエピソードとして追加</label>
+    <label class="row mut" style="margin:4px 0"><input type="radio" name="addMode" value="new" checked=""> 新しいエピソードとして追加</label>
     <label class="row mut" style="margin:4px 0"><input type="radio" name="addMode" value="rep"> 選択中のエピソードを置き換え（同じセリフの記録は引き継ぎ）</label>
     <div class="row"><button type="button" class="btn pr" id="sLoad">追加する</button></div>
   </details>
   <details>
     <summary>🇯🇵 選択中のエピソードに日本語訳を取り込む</summary>
-    <p class="mut">対象：<b id="jCur"></b><br>「モニカ：〜」のような話者付きでも、1行＝1セリフでも読み込めます。英語Scriptのセリフと<b>上から順番に</b>対応させます。</p>
+    <p class="mut">対象：<b id="jCur">Scripts 105</b><br>「モニカ：〜」のような話者付きでも、1行＝1セリフでも読み込めます。英語Scriptのセリフと<b>上から順番に</b>対応させます。</p>
     <input type="file" id="jFile" accept=".docx,.txt,text/plain,application/vnd.openxmlformats-officedocument.wordprocessingml.document">
-    <textarea id="jTa" placeholder="モニカ：…&#10;ジョーイ：…" aria-label="日本語訳Script"></textarea>
+    <textarea id="jTa" placeholder="モニカ：…
+ジョーイ：…" aria-label="日本語訳Script"></textarea>
     <p class="mut" id="jInfo" aria-live="polite"></p>
     <div class="row"><label class="mut">英語の何番目のセリフから <input type="number" id="jFrom" value="1" min="1" inputmode="numeric"></label></div>
-    <label class="row mut"><input type="checkbox" id="jOver" checked> 登録済みの訳を上書きする</label>
+    <label class="row mut"><input type="checkbox" id="jOver" checked=""> 登録済みの訳を上書きする</label>
     <div class="row"><button type="button" class="btn pr" id="jApply">登録</button><button type="button" class="btn" id="jCopy">英語一覧をコピー（訳作成用）</button></div>
   </details>
   <details>
     <summary>⚙ 設定</summary>
     <div class="lbl">お手本の合成音声（スピーキングの比較対象）</div>
-    <select id="voice" style="width:100%"></select>
+    <select id="voice" style="width:100%"><option value="">自動（英語・米国）</option><option value="Google US English">Google US English (en-US)</option><option value="Google UK English Female">Google UK English Female (en-GB)</option><option value="Google UK English Male">Google UK English Male (en-GB)</option></select>
     <div class="lbl">目安スピード（合成音声をまだ再生していないフレーズの比較基準）</div>
     <div class="row"><input type="number" id="refWpm" min="80" max="260" step="5" inputmode="numeric"> <span class="mut">語/分（Friendsは速め：170前後）</span></div>
     <div class="lbl">繰り返しの間隔</div>
@@ -280,7 +282,7 @@ ul.fb li small{display:block;color:var(--mut);margin-top:2px}
       <option value="both">録音＋判定（自分の声の再生・スピード比較あり）</option>
       <option value="sr">判定のみ（停止できない・判定されない場合に）</option>
     </select>
-    <p class="mut" id="envInfo"></p>
+    <p class="mut" id="envInfo">この端末の対応状況：音声読み上げ ○／音声認識 ○／録音 ○／HTTPS ○</p>
   </details>
   <details>
     <summary>💾 バックアップ</summary>
@@ -288,7 +290,7 @@ ul.fb li small{display:block;color:var(--mut);margin-top:2px}
     <div class="row"><button type="button" class="btn" id="bExp">書き出し（JSON）</button><label class="btn" style="display:inline-flex;align-items:center">読み込み<input type="file" id="bImp" accept=".json,application/json" class="hide"></label></div>
     <a id="bLink" class="hide" download="friends_trainer_backup.json">ダウンロード</a>
     <button type="button" class="btn dg" id="bReset">選択中のエピソードの記録を削除（訳は残す）</button>
-    <p class="mut" id="storeInfo"></p>
+    <p class="mut" id="storeInfo">保存データ：約 635 KB（ブラウザの上限は概ね5MB程度。1話あたり約50〜100KB）</p>
   </details>
 </section>
 </main>
@@ -299,7 +301,7 @@ ul.fb li small{display:block;color:var(--mut);margin-top:2px}
   <button type="button" data-v="list"><span>📊</span>理解度</button>
   <button type="button" data-v="data"><span>⚙</span>データ</button>
 </nav>
-<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="toast" id="toast" role="status" aria-live="polite">「Scripts 105」275フレーズを読み込みました／訳 238セリフ登録（件数一致 ✓）</div>
 <script>
 const Core=(()=>{
 'use strict';
@@ -862,4 +864,5 @@ renderAll();
 })();
 
 </script>
+
 </body></html>
